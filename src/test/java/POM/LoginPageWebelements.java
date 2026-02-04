@@ -43,8 +43,5 @@ public WebElement getLoginbtn() {
 	return loginbtn;
 }
 
-public void selectLocation() {
-	return ;
-}
 
 }
