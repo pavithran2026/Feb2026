@@ -1,5 +1,6 @@
-package org.frameWork;
+package org.test;
 
+import org.base.BaseClass;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Parameters;
@@ -30,6 +31,6 @@ public class TestNG extends BaseClass {
 
     @AfterClass
     private void Postcondtion() {
-       // closeTheBrwoser();
+        //closeTheBrwoser();
     }
 }

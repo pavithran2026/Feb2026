@@ -1,4 +1,6 @@
-package org.frameWork;
+package org.test;
+
+import org.base.BaseClass;
 
 import POM.LoginPageWebelements;
 

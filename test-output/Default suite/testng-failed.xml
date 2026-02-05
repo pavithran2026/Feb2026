@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="org.frameWork.TestNG">
+      <class name="org.test.TestNG">
         <methods>
-          <include name="Postcondtion"/>
-          <include name="Launchurl"/>
           <include name="precondtion"/>
+          <include name="Launchurl"/>
+          <include name="Postcondtion"/>
         </methods>
-      </class> <!-- org.frameWork.TestNG -->
+      </class> <!-- org.test.TestNG -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
