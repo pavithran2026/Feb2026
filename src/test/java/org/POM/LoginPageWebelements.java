@@ -1,4 +1,4 @@
-package POM;
+package org.POM;
 
 import org.base.BaseClass;
 import org.openqa.selenium.WebElement;

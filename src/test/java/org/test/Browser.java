@@ -1,8 +1,7 @@
 package org.test;
 
+import org.POM.LoginPageWebelements;
 import org.base.BaseClass;
-
-import POM.LoginPageWebelements;
 
 public class Browser extends BaseClass {
 
